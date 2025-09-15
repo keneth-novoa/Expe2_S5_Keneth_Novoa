@@ -1,0 +1,5 @@
+com\mycompany\gestioninventariojava\app\MenuPrincipal.class
+com\mycompany\gestioninventariojava\model\IExportadorInforme.class
+com\mycompany\gestioninventariojava\model\Producto.class
+com\mycompany\gestioninventariojava\model\ExportadorCSV.class
+com\mycompany\gestioninventariojava\model\Inventario.class
